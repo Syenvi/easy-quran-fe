@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy Quran - Belajar Al-Quran dengan Mudah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0fdfa",
+                100: "#ccfbf1",
+                200: "#99f6e4",
+                300: "#5eead4",
+                400: "#2dd4bf",
+                500: "#14b8a6",
+                600: "#0d9488",
+                700: "#0f766e",
+                800: "#115e59",
+                900: "#134e4a",
+              },
+              secondary: {
+                400: "#facc15",
+                500: "#eab308",
+                600: "#ca8a04",
+              },
+            },
+            fontFamily: {
+              arabic: ["Amiri", "serif"],
+              sans: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans bg-white">
+    <!-- 1. HEADER -->
+    <header class="fixed top-0 w-full bg-primary-700 text-white z-50 shadow-lg">
+      <div class="container mx-auto px-4">
+        <div class="flex justify-between items-center py-4">
+          <div class="flex items-center space-x-3">
+            <img
+              src="https://images.pexels.com/photos/8423113/pexels-photo-8423113.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop"
+              alt="Easy Quran Logo"
+              class="w-10 h-10 rounded-full"
+            />
+            <span class="text-xl font-bold">EASY QURAN</span>
+          </div>
+          <nav class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="text-white hover:text-teal-200 transition-colors"
+              >Home</a
+            >
+            <a
+              href="#about"
+              class="text-white hover:text-teal-200 transition-colors"
+              >About</a
+            >
+          </nav>
+          <button class="md:hidden hamburger flex flex-col space-y-1">
+            <span class="w-6 h-0.5 bg-white transition-all"></span>
+            <span class="w-6 h-0.5 bg-white transition-all"></span>
+            <span class="w-6 h-0.5 bg-white transition-all"></span>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <nav
+        class="md:hidden absolute top-full left-0 right-0 bg-teal-700 shadow-lg hidden"
+        id="mobile-menu"
+      >
+        <div class="px-4 py-2 space-y-2">
+          <a href="#home" class="block text-white hover:text-teal-200 py-2"
+            >Home</a
+          >
+          <a href="#about" class="block text-white hover:text-teal-200 py-2"
+            >About</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="relative min-h-screen overflow-hidden">
+      <!-- Hero Slides Container -->
+      <div class="hero-slider relative h-screen">
+        <!-- Slide 1 -->
+        <div
+          class="slide opacity-0 absolute inset-0 transition-opacity duration-1000"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-teal-800 to-teal-600"
+          ></div>
+          <div
+            class="absolute inset-0"
+            style="
+              background-image: url('https://images.pexels.com/photos/2608353/pexels-photo-2608353.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop');
+              background-size: cover;
+              background-position: center;
+            "
+          ></div>
+          <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+          <div
+            class="relative z-10 container mx-auto px-4 h-full flex items-center"
+          >
+            <div class="max-w-2xl text-white">
+              <h1
+                class="hero-title text-5xl md:text-6xl font-bold mb-6 opacity-0 transform translate-y-10"
+              >
+                Belajar Al-Quran Jadi Mudah
+              </h1>
+              <p
+                class="hero-subtitle text-xl mb-8 opacity-0 transform translate-y-10"
+              >
+                Platform pembelajaran Al-Quran modern dengan metode yang mudah
+                dipahami untuk semua kalangan
+              </p>
+              <button
+                class="hero-button bg-yellow-500 hover:bg-yellow-600 text-black px-8 py-3 rounded-lg font-semibold text-lg transition-all opacity-0 transform translate-y-10 hover:scale-105"
+              >
+                Mulai Belajar Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div
+          class="slide opacity-0 absolute inset-0 transition-opacity duration-1000"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-green-800 to-green-600"
+          ></div>
+          <div
+            class="absolute inset-0"
+            style="
+              background-image: url('https://images.pexels.com/photos/7249191/pexels-photo-7249191.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop');
+              background-size: cover;
+              background-position: center;
+            "
+          ></div>
+          <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+          <div
+            class="relative z-10 container mx-auto px-4 h-full flex items-center"
+          >
+            <div class="max-w-2xl text-white">
+              <h1
+                class="hero-title text-5xl md:text-6xl font-bold mb-6 opacity-0 transform translate-y-10"
+              >
+                Metode Pembelajaran Interaktif
+              </h1>
+              <p
+                class="hero-subtitle text-xl mb-8 opacity-0 transform translate-y-10"
+              >
+                Belajar dengan teknologi terdepan dan bimbingan ustadz
+                berpengalaman
+              </p>
+              <button
+                class="hero-button bg-yellow-500 hover:bg-yellow-600 text-black px-8 py-3 rounded-lg font-semibold text-lg transition-all opacity-0 transform translate-y-10 hover:scale-105"
+              >
+                Lihat Program Kami
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div
+          class="slide opacity-0 absolute inset-0 transition-opacity duration-1000"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-blue-800 to-blue-600"
+          ></div>
+          <div
+            class="absolute inset-0"
+            style="
+              background-image: url('https://images.pexels.com/photos/8522578/pexels-photo-8522578.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop');
+              background-size: cover;
+              background-position: center;
+            "
+          ></div>
+          <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+          <div
+            class="relative z-10 container mx-auto px-4 h-full flex items-center"
+          >
+            <div class="max-w-2xl text-white">
+              <h1
+                class="hero-title text-5xl md:text-6xl font-bold mb-6 opacity-0 transform translate-y-10"
+              >
+                Bergabung dengan Komunitas
+              </h1>
+              <p
+                class="hero-subtitle text-xl mb-8 opacity-0 transform translate-y-10"
+              >
+                Ribuan siswa telah merasakan kemudahan belajar Al-Quran bersama
+                Easy Quran
+              </p>
+              <button
+                class="hero-button bg-yellow-500 hover:bg-yellow-600 text-black px-8 py-3 rounded-lg font-semibold text-lg transition-all opacity-0 transform translate-y-10 hover:scale-105"
+              >
+                Gabung Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Dots -->
+      <div
+        class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-3 z-20"
+      >
+        <button
+          class="dot w-3 h-3 rounded-full bg-white bg-opacity-50 hover:bg-opacity-100 transition-all"
+          data-slide="0"
+        ></button>
+        <button
+          class="dot w-3 h-3 rounded-full bg-white bg-opacity-50 hover:bg-opacity-100 transition-all"
+          data-slide="1"
+        ></button>
+        <button
+          class="dot w-3 h-3 rounded-full bg-white bg-opacity-50 hover:bg-opacity-100 transition-all"
+          data-slide="2"
+        ></button>
+      </div>
+
+      <!-- Arrow Navigation -->
+      <button
+        class="prev-btn absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-colors z-30"
+      >
+        ←
+      </button>
+      <button
+        class="next-btn absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-colors z-30"
+      >
+        →
+      </button>
+    </section>
+
+    <!-- 3. PILAR EASY QURAN -->
+    <section id="pillars" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 fade-in-up" data-delay="0">
+          <h2 class="text-4xl font-bold text-gray-800 mb-4">
+            5 Pilar Easy Quran
+          </h2>
+          <p class="text-xl text-gray-600">
+            Fondasi pembelajaran Al-Quran yang efektif dan menyenangkan
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-5 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="100"
+          >
+            <div class="text-4xl mb-4">📖</div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Mudah</h3>
+            <p class="text-gray-600">
+              Metode pembelajaran yang sederhana dan mudah dipahami
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="200"
+          >
+            <div class="text-4xl mb-4">💻</div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Interaktif</h3>
+            <p class="text-gray-600">
+              Pembelajaran dengan teknologi interaktif modern
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="300"
+          >
+            <div class="text-4xl mb-4">🎯</div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Modern</h3>
+            <p class="text-gray-600">
+              Pendekatan modern sesuai perkembangan zaman
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="400"
+          >
+            <div class="text-4xl mb-4">👥</div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">Komunitas</h3>
+            <p class="text-gray-600">
+              Belajar bersama dalam komunitas yang solid
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="500"
+          >
+            <div class="text-4xl mb-4">🏆</div>
+            <h3 class="text-xl font-semibold text-gray-800 mb-2">
+              Bersertifikat
+            </h3>
+            <p class="text-gray-600">
+              Dapatkan sertifikat resmi setelah menyelesaikan program
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT US -->
+    <section id="about" class="py-20 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="slide-in-left" data-delay="0">
+            <img
+              src="https://images.pexels.com/photos/19404922/pexels-photo-19404922.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
+              alt="Pembelajaran Al-Quran"
+              class="rounded-lg shadow-lg w-full"
+            />
+          </div>
+
+          <div class="slide-in-right" data-delay="200">
+            <h2 class="text-4xl font-bold text-gray-800 mb-6">
+              Revolusi Pembelajaran Al-Quran
+            </h2>
+            <p class="text-lg text-gray-600 mb-6">
+              Easy Quran hadir sebagai solusi modern untuk mempelajari Al-Quran
+              dengan mudah dan menyenangkan. Kami menggabungkan metode
+              tradisional yang terbukti dengan teknologi terkini.
+            </p>
+            <p class="text-lg text-gray-600 mb-8">
+              Dengan lebih dari 10,000 siswa aktif dan ratusan ustadz
+              berpengalaman, kami berkomitmen memberikan pengalaman belajar
+              Al-Quran terbaik untuk semua kalangan.
+            </p>
+            <div
+              class="grid grid-cols-2 gap-6 mb-8 fade-in-up"
+              data-delay="400"
+            >
+              <div class="text-center fade-in-up" data-delay="500">
+                <div class="text-3xl font-bold text-teal-600 mb-2">10K+</div>
+                <div class="text-gray-600">Siswa Aktif</div>
+              </div>
+              <div class="text-center fade-in-up" data-delay="600">
+                <div class="text-3xl font-bold text-teal-600 mb-2">500+</div>
+                <div class="text-gray-600">Ustadz Berpengalaman</div>
+              </div>
+            </div>
+            <button
+              class="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors fade-in-up"
+              data-delay="700"
+            >
+              Pelajari Lebih Lanjut
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EVENT TERBARU -->
+    <section id="events" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 fade-in-up" data-delay="0">
+          <h2 class="text-4xl font-bold text-gray-800 mb-4">Event Terbaru</h2>
+          <p class="text-xl text-gray-600">
+            Ikuti berbagai kegiatan menarik dari Easy Quran
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-8">
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 slide-in-left hover:scale-105"
+            data-delay="100"
+          >
+            <img
+              src="https://images.pexels.com/photos/7594089/pexels-photo-7594089.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop"
+              alt="Webinar Tahfidz"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium"
+                  >Webinar</span
+                >
+                <span class="text-teal-600 font-semibold">15 Des</span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Webinar Metode Tahfidz Modern
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Pelajari teknik menghafal Al-Quran dengan metode yang efektif
+                dan modern
+              </p>
+              <button
+                class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Daftar Gratis
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="200"
+          >
+            <img
+              src="https://images.pexels.com/photos/6281992/pexels-photo-6281992.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop"
+              alt="Workshop Tajwid"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium"
+                  >Workshop</span
+                >
+                <span class="text-teal-600 font-semibold">20 Des</span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Workshop Tajwid Praktis
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Kuasai kaidah tajwid dengan praktik langsung dan bimbingan ahli
+              </p>
+              <button
+                class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Daftar Sekarang
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="300"
+          >
+            <img
+              src="https://images.pexels.com/photos/7594420/pexels-photo-7594420.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop"
+              alt="Kompetisi Qiraah"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium"
+                  >Kompetisi</span
+                >
+                <span class="text-teal-600 font-semibold">25 Des</span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Kompetisi Qiraah Online
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Tunjukkan kemampuan qiraah Anda dalam kompetisi tingkat nasional
+              </p>
+              <button
+                class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Ikut Kompetisi
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 slide-in-right hover:scale-105"
+            data-delay="400"
+          >
+            <img
+              src="https://images.pexels.com/photos/5996969/pexels-photo-5996969.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop"
+              alt="Seminar Parenting Islami"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center justify-between mb-3">
+                <span
+                  class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium"
+                  >Seminar</span
+                >
+                <span class="text-teal-600 font-semibold">30 Des</span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Seminar Parenting Islami
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Mendidik anak dengan nilai-nilai Al-Quran dalam era digital
+              </p>
+              <button
+                class="w-full bg-teal-600 hover:bg-teal-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Daftar Event
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MAIN PROGRAM -->
+    <section id="programs" class="py-20">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 fade-in-up" data-delay="0">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary-800 mb-4">
+            Program Unggulan Easy Quran
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Pilih program pembelajaran yang sesuai dengan kebutuhan dan level
+            Anda
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div
+            class="bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 slide-in-left hover:scale-105"
+            data-delay="100"
+          >
+            <div class="w-20 h-20 mx-auto mb-6 rounded-full overflow-hidden">
+              <img
+                src="https://images.pexels.com/photos/4050334/pexels-photo-4050334.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop"
+                alt="Baca Quran"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="text-xl font-semibold text-primary-700 mb-3">
+              Baca Quran
+            </h3>
+            <p class="text-gray-600 mb-6">
+              Program dasar untuk belajar membaca Al-Quran dengan benar dan
+              lancar
+            </p>
+            <ul class="text-sm text-gray-600 mb-6 space-y-2">
+              <li>• Pengenalan huruf hijaiyah</li>
+              <li>• Belajar harakat</li>
+              <li>• Latihan membaca</li>
+            </ul>
+            <button
+              class="w-full bg-primary-600 hover:bg-primary-700 text-white py-3 rounded-lg transition-colors"
+            >
+              Mulai Belajar
+            </button>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="200"
+          >
+            <div class="w-20 h-20 mx-auto mb-6 rounded-full overflow-hidden">
+              <img
+                src="https://images.pexels.com/photos/4050302/pexels-photo-4050302.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop"
+                alt="Tajwid"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="text-xl font-semibold text-primary-700 mb-3">Tajwid</h3>
+            <p class="text-gray-600 mb-6">
+              Pelajari kaidah tajwid untuk membaca Al-Quran dengan indah dan
+              benar
+            </p>
+            <ul class="text-sm text-gray-600 mb-6 space-y-2">
+              <li>• Hukum nun sukun</li>
+              <li>• Hukum mim sukun</li>
+              <li>• Mad dan qalqalah</li>
+            </ul>
+            <button
+              class="w-full bg-primary-600 hover:bg-primary-700 text-white py-3 rounded-lg transition-colors"
+            >
+              Pelajari Tajwid
+            </button>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="300"
+          >
+            <div class="w-20 h-20 mx-auto mb-6 rounded-full overflow-hidden">
+              <img
+                src="https://images.pexels.com/photos/8423072/pexels-photo-8423072.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop"
+                alt="Tahfidz"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="text-xl font-semibold text-primary-700 mb-3">Tahfidz</h3>
+            <p class="text-gray-600 mb-6">
+              Program menghafal Al-Quran dengan metode yang efektif dan teruji
+            </p>
+            <ul class="text-sm text-gray-600 mb-6 space-y-2">
+              <li>• Metode menghafal</li>
+              <li>• Teknik muraja'ah</li>
+              <li>• Target hafalan</li>
+            </ul>
+            <button
+              class="w-full bg-primary-600 hover:bg-primary-700 text-white py-3 rounded-lg transition-colors"
+            >
+              Mulai Menghafal
+            </button>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-lg shadow-lg text-center hover:shadow-xl transition-all duration-300 slide-in-right hover:scale-105"
+            data-delay="400"
+          >
+            <div class="w-20 h-20 mx-auto mb-6 rounded-full overflow-hidden">
+              <img
+                src="https://images.pexels.com/photos/6187831/pexels-photo-6187831.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop"
+                alt="Tafsir"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h3 class="text-xl font-semibold text-primary-700 mb-3">Tafsir</h3>
+            <p class="text-gray-600 mb-6">
+              Memahami makna dan kandungan ayat-ayat Al-Quran secara mendalam
+            </p>
+            <ul class="text-sm text-gray-600 mb-6 space-y-2">
+              <li>• Tafsir per ayat</li>
+              <li>• Asbabun nuzul</li>
+              <li>• Hikmah dan pelajaran</li>
+            </ul>
+            <button
+              class="w-full bg-primary-600 hover:bg-primary-700 text-white py-3 rounded-lg transition-colors"
+            >
+              Pelajari Tafsir
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. KAJIAN RUTIN -->
+    <section class="py-20 bg-gray-50 animate-on-scroll">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 fade-in-up">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary-800 mb-4">
+            Kajian Rutin
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Ikuti kajian rutin mingguan untuk memperdalam pemahaman Al-Quran
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 slide-in-left hover:scale-105"
+            data-delay="100"
+          >
+            <img
+              src="https://images.pexels.com/photos/8164817/pexels-photo-8164817.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Tafsir Mingguan"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-primary-700 mb-2">
+                Tafsir Al-Quran
+              </h3>
+              <p class="text-secondary-600 font-medium mb-3">
+                Setiap Senin, 20:00 WIB
+              </p>
+              <p class="text-gray-600 text-sm mb-4">
+                Kajian tafsir Al-Quran dengan pendekatan kontemporer
+              </p>
+              <button
+                class="w-full bg-primary-600 hover:bg-primary-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Ikuti Kajian
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="200"
+          >
+            <img
+              src="https://images.pexels.com/photos/8164745/pexels-photo-8164745.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Tahsin Quran"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-primary-700 mb-2">
+                Tahsin Al-Quran
+              </h3>
+              <p class="text-secondary-600 font-medium mb-3">
+                Setiap Rabu, 19:30 WIB
+              </p>
+              <p class="text-gray-600 text-sm mb-4">
+                Perbaikan bacaan Al-Quran dengan bimbingan langsung
+              </p>
+              <button
+                class="w-full bg-primary-600 hover:bg-primary-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Ikuti Kajian
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="300"
+          >
+            <img
+              src="https://images.pexels.com/photos/8489072/pexels-photo-8489072.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Hafalan Quran"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-primary-700 mb-2">
+                Muraja'ah Hafalan
+              </h3>
+              <p class="text-secondary-600 font-medium mb-3">
+                Setiap Jumat, 18:00 WIB
+              </p>
+              <p class="text-gray-600 text-sm mb-4">
+                Sesi muraja'ah bersama untuk menjaga hafalan Al-Quran
+              </p>
+              <button
+                class="w-full bg-primary-600 hover:bg-primary-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Ikuti Kajian
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 slide-in-right hover:scale-105"
+            data-delay="400"
+          >
+            <img
+              src="https://images.pexels.com/photos/17224952/pexels-photo-17224952.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Diskusi Quran"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-primary-700 mb-2">
+                Diskusi Tematik
+              </h3>
+              <p class="text-secondary-600 font-medium mb-3">
+                Setiap Minggu, 09:00 WIB
+              </p>
+              <p class="text-gray-600 text-sm mb-4">
+                Diskusi tema-tema Al-Quran dalam kehidupan sehari-hari
+              </p>
+              <button
+                class="w-full bg-primary-600 hover:bg-primary-700 text-white py-2 rounded-lg transition-colors"
+              >
+                Ikuti Kajian
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PERADABAN ISLAM -->
+    <section class="py-20">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 fade-in-up" data-delay="0">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary-800 mb-4">
+            Jejak Peradaban Al-Quran
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Menelusuri perjalanan Al-Quran dalam membangun peradaban Islam di
+            dunia
+          </p>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto slide-in-left" data-delay="200">
+          <img
+            src="https://images.pexels.com/photos/335393/pexels-photo-335393.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&fit=crop"
+            alt="Peta Dunia"
+            class="w-full h-96 object-cover rounded-lg shadow-lg"
+          />
+
+          <!-- Marker Points -->
+          <div
+            class="absolute top-1/3 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
+          >
+            <div class="civilization-point group cursor-pointer">
+              <div
+                class="w-4 h-4 bg-secondary-500 rounded-full animate-pulse border-2 border-white shadow-lg"
+              ></div>
+              <div
+                class="absolute bottom-6 left-1/2 transform -translate-x-1/2 bg-primary-700 text-white px-3 py-2 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap"
+              >
+                Makkah - Turunnya Al-Quran
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute top-1/4 left-3/5">
+            <div class="civilization-point group cursor-pointer">
+              <div
+                class="w-4 h-4 bg-secondary-500 rounded-full animate-pulse border-2 border-white shadow-lg"
+              ></div>
+              <div
+                class="absolute bottom-6 left-1/2 transform -translate-x-1/2 bg-primary-700 text-white px-3 py-2 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap"
+              >
+                Baghdad - Pusat Ilmu
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute top-1/3 left-1/4">
+            <div class="civilization-point group cursor-pointer">
+              <div
+                class="w-4 h-4 bg-secondary-500 rounded-full animate-pulse border-2 border-white shadow-lg"
+              ></div>
+              <div
+                class="absolute bottom-6 left-1/2 transform -translate-x-1/2 bg-primary-700 text-white px-3 py-2 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap"
+              >
+                Cordoba - Andalusia
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute top-1/5 left-1/2">
+            <div class="civilization-point group cursor-pointer">
+              <div
+                class="w-4 h-4 bg-secondary-500 rounded-full animate-pulse border-2 border-white shadow-lg"
+              ></div>
+              <div
+                class="absolute bottom-6 left-1/2 transform -translate-x-1/2 bg-primary-700 text-white px-3 py-2 rounded-lg text-sm opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap"
+              >
+                Istanbul - Ottoman
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-12 grid md:grid-cols-3 gap-8 slide-in-right"
+          data-delay="400"
+        >
+          <div class="text-center fade-in-up" data-delay="600">
+            <div class="text-3xl font-bold text-primary-700 mb-2">1400+</div>
+            <div class="text-gray-600">Tahun Sejarah</div>
+          </div>
+          <div class="text-center fade-in-up" data-delay="700">
+            <div class="text-3xl font-bold text-primary-700 mb-2">50+</div>
+            <div class="text-gray-600">Negara Muslim</div>
+          </div>
+          <div class="text-center fade-in-up" data-delay="800">
+            <div class="text-3xl font-bold text-primary-700 mb-2">1.8M</div>
+            <div class="text-gray-600">Umat Muslim</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TESTIMONI -->
+    <section class="py-20 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 fade-in-up" data-delay="0">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary-800 mb-4">
+            Apa Kata Mereka
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Testimoni dari para siswa dan alumni Easy Quran
+          </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto slide-in-left space-y-5" data-delay="200">
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <div class="text-4xl text-secondary-500 mb-4">"</div>
+            <p class="text-lg text-gray-700 mb-6 italic">
+              "Easy Quran benar-benar memudahkan saya dalam belajar Al-Quran.
+              Metodenya sangat praktis dan mudah dipahami. Dalam 3 bulan, bacaan
+              saya sudah jauh lebih baik!"
+            </p>
+            <div class="flex items-center justify-center space-x-4">
+              <img
+                src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop"
+                alt="Ahmad Fauzi"
+                class="w-16 h-16 rounded-full"
+              />
+              <div class="text-left">
+                <h4 class="font-semibold text-primary-700">Ahmad Fauzi</h4>
+                <p class="text-gray-600 text-sm">Mahasiswa, Jakarta</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <div class="text-4xl text-secondary-500 mb-4">"</div>
+            <p class="text-lg text-gray-700 mb-6 italic">
+              "Program tahfidz di Easy Quran sangat terstruktur. Saya berhasil
+              menghafal 5 juz dalam setahun dengan metode mereka. Alhamdulillah
+              sangat membantu!"
+            </p>
+            <div class="flex items-center justify-center space-x-4">
+              <img
+                src="https://images.pexels.com/photos/6069104/pexels-photo-6069104.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop"
+                alt="Siti Aisyah"
+                class="w-16 h-16 rounded-full"
+              />
+              <div class="text-left">
+                <h4 class="font-semibold text-primary-700">Siti Aisyah</h4>
+                <p class="text-gray-600 text-sm">Ibu Rumah Tangga, Bandung</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+            <div class="text-4xl text-secondary-500 mb-4">"</div>
+            <p class="text-lg text-gray-700 mb-6 italic">
+              "Sebagai pemula, saya sangat terbantu dengan platform Easy Quran.
+              Instrukturnya sabar dan materinya mudah diikuti. Sekarang saya
+              sudah bisa membaca Al-Quran dengan lancar!"
+            </p>
+            <div class="flex items-center justify-center space-x-4">
+              <img
+                src="https://images.pexels.com/photos/8197544/pexels-photo-8197544.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop"
+                alt="Budi Santoso"
+                class="w-16 h-16 rounded-full"
+              />
+              <div class="text-left">
+                <h4 class="font-semibold text-primary-700">Budi Santoso</h4>
+                <p class="text-gray-600 text-sm">Karyawan Swasta, Surabaya</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. BERITA -->
+    <section id="news" class="py-20">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16 fade-in-up" data-delay="0">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary-800 mb-4">
+            Berita Terbaru
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Update terkini seputar perkembangan Easy Quran dan dunia
+            pembelajaran Al-Quran
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 slide-in-left hover:scale-105"
+            data-delay="100"
+          >
+            <img
+              src="https://images.pexels.com/photos/8164817/pexels-photo-8164817.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Aplikasi Mobile"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center space-x-2 mb-3">
+                <span class="text-xs text-gray-500">10 Des 2024</span>
+                <span class="w-1 h-1 bg-gray-400 rounded-full"></span>
+                <span
+                  class="text-xs bg-primary-100 text-primary-800 px-2 py-1 rounded-full"
+                  >Teknologi</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Peluncuran Aplikasi Mobile Easy Quran
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Kini belajar Al-Quran semakin mudah dengan aplikasi mobile yang
+                dapat diakses kapan saja...
+              </p>
+              <a
+                href="#"
+                class="text-primary-600 hover:text-primary-700 font-medium text-sm"
+              >
+                Baca Selengkapnya →
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="200"
+          >
+            <img
+              src="https://images.pexels.com/photos/6187835/pexels-photo-6187835.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Kompetisi Tahfidz"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center space-x-2 mb-3">
+                <span class="text-xs text-gray-500">8 Des 2024</span>
+                <span class="w-1 h-1 bg-gray-400 rounded-full"></span>
+                <span
+                  class="text-xs bg-secondary-100 text-secondary-800 px-2 py-1 rounded-full"
+                  >Event</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Kompetisi Tahfidz Nasional 2024
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Easy Quran menggelar kompetisi tahfidz tingkat nasional dengan
+                total hadiah ratusan juta...
+              </p>
+              <a
+                href="#"
+                class="text-primary-600 hover:text-primary-700 font-medium text-sm"
+              >
+                Baca Selengkapnya →
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 fade-in-up hover:scale-105"
+            data-delay="300"
+          >
+            <img
+              src="https://images.pexels.com/photos/8164745/pexels-photo-8164745.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Kerjasama Pesantren"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center space-x-2 mb-3">
+                <span class="text-xs text-gray-500">5 Des 2024</span>
+                <span class="w-1 h-1 bg-gray-400 rounded-full"></span>
+                <span
+                  class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full"
+                  >Kerjasama</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Kerjasama dengan 100 Pesantren
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Easy Quran menjalin kerjasama dengan 100 pesantren di seluruh
+                Indonesia untuk program digital...
+              </p>
+              <a
+                href="#"
+                class="text-primary-600 hover:text-primary-700 font-medium text-sm"
+              >
+                Baca Selengkapnya →
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 slide-in-right hover:scale-105"
+            data-delay="400"
+          >
+            <img
+              src="https://images.pexels.com/photos/15938260/pexels-photo-15938260.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop"
+              alt="Prestasi Siswa"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <div class="flex items-center space-x-2 mb-3">
+                <span class="text-xs text-gray-500">3 Des 2024</span>
+                <span class="w-1 h-1 bg-gray-400 rounded-full"></span>
+                <span
+                  class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded-full"
+                  >Prestasi</span
+                >
+              </div>
+              <h3 class="text-lg font-semibold text-gray-800 mb-2">
+                Siswa Easy Quran Juara Internasional
+              </h3>
+              <p class="text-gray-600 text-sm mb-4">
+                Bangga! Siswa Easy Quran meraih juara 1 kompetisi tilawah
+                tingkat internasional di Malaysia...
+              </p>
+              <a
+                href="#"
+                class="text-primary-600 hover:text-primary-700 font-medium text-sm"
+              >
+                Baca Selengkapnya →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer id="contact" class="bg-primary-800 text-white py-16">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-4 gap-8 mb-8">
+          <div class="space-y-4 fade-in-up" data-delay="0">
+            <div class="flex items-center space-x-3">
+              <img
+                src="https://images.pexels.com/photos/8423113/pexels-photo-8423113.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop"
+                alt="Easy Quran Logo"
+                class="w-10 h-10 rounded-full"
+              />
+              <span class="text-xl font-bold">EASY QURAN</span>
+            </div>
+            <p class="text-gray-300 leading-relaxed">
+              Platform pembelajaran Al-Quran terdepan yang memudahkan setiap
+              muslim untuk belajar, memahami, dan mengamalkan Al-Quran dalam
+              kehidupan sehari-hari.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="text-gray-300 hover:text-secondary-400 transition-colors"
+                >Facebook</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-secondary-400 transition-colors"
+                >Instagram</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-secondary-400 transition-colors"
+                >YouTube</a
+              >
+              <a
+                href="#"
+                class="text-gray-300 hover:text-secondary-400 transition-colors"
+                >WhatsApp</a
+              >
+            </div>
+          </div>
+
+          <div class="slide-in-left" data-delay="100">
+            <h3 class="text-lg font-semibold mb-4 text-secondary-400">
+              Program
+            </h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Baca Quran</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Tajwid</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Tahfidz</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Tafsir</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="fade-in-up" data-delay="200">
+            <h3 class="text-lg font-semibold mb-4 text-secondary-400">
+              Layanan
+            </h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Kelas Online</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Konsultasi</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Sertifikasi</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Komunitas</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="slide-in-right" data-delay="300">
+            <h3 class="text-lg font-semibold mb-4 text-secondary-400">
+              Kontak
+            </h3>
+            <ul class="space-y-2 text-gray-300">
+              <li class="flex items-center space-x-2">
+                <span>📍</span>
+                <span>Jl. Pembelajaran No. 123, Sukabumi</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span>📞</span>
+                <span>+62 89 890 121 823</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span>✉️</span>
+                <span>info@easyquran.id</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span>🌐</span>
+                <span>www.easyquran.id</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-primary-700 pt-8 text-center fade-in-up"
+          data-delay="400"
+        >
+          <p class="text-gray-300">
+            &copy; 2024 Easy Quran. All rights reserved. |
+            <span class="font-arabic text-secondary-400"
+              >بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</span
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
